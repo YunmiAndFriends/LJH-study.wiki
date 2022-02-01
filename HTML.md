@@ -1,7 +1,5 @@
 # HTML 정리 목록
 1. [하이퍼텍스트와 속성](https://github.com/YunmiAndFriends/LJH-study/wiki/HTML#%ED%95%98%EC%9D%B4%ED%8D%BC%ED%85%8D%EC%8A%A4%ED%8A%B8%EC%99%80-%EC%86%8D%EC%84%B1 "하이퍼텍스트와 속성")
-   - a 태그
-   - 역사 
 2. 태그의 중첩과 목록
 
 ## 하이퍼텍스트와 속성
