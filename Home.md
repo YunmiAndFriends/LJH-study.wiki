@@ -1,1 +1,1 @@
-Welcome to the LJH-study wiki!
+# 스터디 목록
