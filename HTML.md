@@ -23,7 +23,7 @@
 - `<ol></ol>` 태그 : `<li>` 태그로 작성한 목록 그룹핑,  ordered list 약자, 순서 o
 
 ## 문서의 구조<a id="N3"></a>
-```
+```html
 <!DOCTYPE html><!-- html5 표준-->
  <html>
   <head>
