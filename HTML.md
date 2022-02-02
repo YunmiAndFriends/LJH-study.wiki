@@ -65,7 +65,7 @@
 - `<th></th>` : 제목
 - `<thead></thead>, <tbody></tbody>, <tfoot></tfoot>` : 순서대로 가장 위, 중간, 마지막
 
-`<table> 태그의 속성`
+### `<table> 태그의 속성`
 - border : 표의 두께
 - rowspan : 가로로 합칠 때 사용
 - colspan : 세로로 합칠 때 사용
