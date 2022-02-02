@@ -48,3 +48,11 @@
 - `<p></p>` : 단락 표시 태그
 - `<br>` : 줄바꿈 태그
 - `<img>` : HTML2부터 시작
+
+```
+<img> 태그 속성
+- src : <img src="img.jpg">
+- width, height : 이미지의 너비, 높이 표현
+- alt : alternative text 약자, 이미지 정보 나타냄
+- title : 마우스 올릴 시 작성한 이미지에 대한 정보 나타냄
+```
