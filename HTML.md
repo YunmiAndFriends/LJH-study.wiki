@@ -2,6 +2,7 @@
 1. [하이퍼텍스트와 속성](#N1)
 2. [태그의 중첩과 목록](#N2)
 3. [문서의 구조](#N3)
+4. [변천사와 통계](#N4)
 
 ## 하이퍼텍스트와 속성<a id="N1"></a>
 ### a(anchor) 태그 : a 태그 안이 링크임을 알려주는 태그 -> a 태그만으로는 정보 불충분
@@ -37,3 +38,7 @@
   </body>
  </html>
 ```
+
+## 변천사와 통계<a id="N4"></a>
+- [HTML 연대기](http://www.martinrinehart.com/frontend-engineering/engineers/html/html-tag-history.html)
+- [HTML 통계](https://www.advancedwebranking.com/seo/html-study/)
