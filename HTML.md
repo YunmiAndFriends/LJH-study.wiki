@@ -17,6 +17,6 @@
 - HTML (기존의 17개 태그 + 1개 태그(a 태그))
 
 ## 태그의 중첩과 목록<a id="N2"></a>
-- '<li></li>' 태그 : list 약자, 목록화 해줌
-- '<ul></ul>' 태그 : '<li>' 태그로 작성한 목록 그룹핑, unordered list 약자, 순서 x
-- '<ol></ol>' 태그 : '<li>' 태그로 작성한 목록 그룹핑,  ordered list 약자, 순서 o
+- `<li></li>` 태그 : list 약자, 목록화 해줌
+- `<ul></ul>` 태그 : `<li>` 태그로 작성한 목록 그룹핑, unordered list 약자, 순서 x
+- `<ol></ol>` 태그 : `<li>` 태그로 작성한 목록 그룹핑,  ordered list 약자, 순서 o
