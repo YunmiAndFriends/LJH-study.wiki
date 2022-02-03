@@ -12,3 +12,7 @@
 - `<style></style>` 사이에 css 문법 작성
 
 ## HTML과 CSS가 만나는 방법<a id="N2"></a>
+- `<h1 style="color: red">Hello World</h1>`
+- ` <style>
+            h2{color:blue}
+    </style>`
