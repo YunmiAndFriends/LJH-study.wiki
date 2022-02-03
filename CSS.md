@@ -7,7 +7,8 @@
 6. [상속](#N6)
 7. [캐스케이딩](#N7)
 8. [box model](#N8)
-9. [](#N)
+9. [포지션](#N9)
+10. [flex](#N10)
 
 
 ## CSS 소개<a id="N1"></a>
@@ -92,4 +93,23 @@
   - box-sizing: content-box; : 기본값, content의 크기만큼 너비, 높이 지정
   - box-sizing: border-box; : border의 두께가 다르더라도 border의 경계의 크기 동일 
 - `*` : 웹페이지의 등장하는 모든 태그 선택자
-- margin 겹침
+- margin 겹침 : 두 margin값 중 더 큰 값이 두 개의 태그 사이의 간격이 됨
+
+## 포지션<a id="N9"></a>
+- 각각의 element의 위치를 지정하는 방식
+- static
+  - offset 무시
+  - 원래 있어야하는 곳에 정적으로 존재
+- relative
+  - 상대적인 위치에 존재
+  - position type: relative 지정 시 offset 사용 가능
+- absolute
+  - html을 기준으로 위치 지정
+  - 부모와 별개(부모의 자식이 아닌것처럼) -> 크기 등 직접 지정해줘야함
+  - 부모의 position type이 static이면 무시하다가 static이 아닌 position type이 나오면 그 부모의 위치를 기준으로 offset값을 지정
+- fixed
+  - absolute와 비슷
+  - 부모가 없어지기 때문에 자기 content 크기가 됨
+  - 부모 element의 크기는 자식 element의 크기를 포함하지 x
+
+## flex<a id="N10"></a>
