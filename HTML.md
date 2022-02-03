@@ -10,6 +10,7 @@
 9. [검색엔진최적화](#N9)
 10. [웹 개발자 도구](#N10)
 11. [모바일 지원](#N11)
+12. [HTML5}(#N12)
 
 ## 하이퍼텍스트와 속성<a id="N1"></a>
 ### a(anchor) 태그 : a 태그 안이 링크임을 알려주는 태그 -> a 태그만으로는 정보 불충분
@@ -97,3 +98,9 @@
 - [크롬 개발자 도구 수업](https://opentutorials.org/module/306/2865)
 
 ## 모바일 지원<a id="N11"></a>
+- 오른쪽 마우스 클릭 -> 검사 -> 모바일폰 모양 클릭 -> 모바일 화면 미리보기
+- `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
+- content="width=device-width : 화면의 폭을 디바이스의 폭만큼 지정
+- initial-scale=1.0" : 화면의 크기를 각 디바이스의 최적화된 크기로 표현
+
+## HTML5<a id="N12"></a>
