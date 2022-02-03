@@ -3,6 +3,10 @@
 2. [HTML과 CSS가 만나는 방법](#N2)
 3. [선택자 종류](#N3)
 4. [속성](#N4)
+5. [타이포그래피](#N5)
+6. [상속](#N6)
+7. [캐스케이딩](#N7)
+
 
 ## CSS 소개<a id="N1"></a>
 - HTML = 정보 
@@ -46,3 +50,27 @@
    - 태그:focus{} 선택되었을 때 적용, 맨 밑에 작성
 
 ## 속성<a id="N4"></a>
+- [중요 속성](https://opentutorials.org/module/2367/13357)
+- 타이포 그라피, 색상, 박스모델(부피와 관련된 것) 순서대로 가장 많이 사용되는 속성
+
+## 타이포그래피<a id="N5"></a>
+1. font-size
+   - 단위 : px, em, rem
+   - px : 크기 고정, 사용자가 브라우저의 글꼴 크기를 키웠을 때 바뀌지 x
+   - em, rem : 크기 가변적, 사용자의 브라우저 설정에 따라 바뀜(글꼴 크기를 키웠을 때 변화 o)
+   - rem을 사용 : 폰트크기를 조정할 수 있는 사용자의 권리 존중을 위해
+2. color
+   - color 방식 : name(green), rgb(0,255,0), hex(#00FF00)
+3. text-align
+   - 텍스트 위치 지정
+   - center, left, right, justify
+   - text-align: justify; : 양 옆 간격 균등하게 분배
+4. font
+   - [font](https://opentutorials.org/module/2367/13361)
+   - 5rem/2 -> / : line-height
+5. 웹폰트
+
+## 상속<a id="N6"></a>
+- 어떤 element의 속해 있는 하위의 element가 그 성질(속성)을 이어 받는 것
+
+## 캐스케이딩<a id="N7"></a>
