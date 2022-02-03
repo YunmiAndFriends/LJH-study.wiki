@@ -10,7 +10,7 @@
 
 ## CSS 소개<a id="N1"></a>
 - HTML = 정보 
-- CSS = 디자인
+- CSS(Cascading Style Sheet) = 디자인
 - 디자인 분리
   - CSS가 더 효율적임
   - 정보에 집중(전념)
@@ -72,5 +72,6 @@
 
 ## 상속<a id="N6"></a>
 - 어떤 element의 속해 있는 하위의 element가 그 성질(속성)을 이어 받는 것
+- [상속되는 것과 상속되지 않는 것](https://www.w3.org/TR/CSS21/propidx.html)
 
 ## 캐스케이딩<a id="N7"></a>
