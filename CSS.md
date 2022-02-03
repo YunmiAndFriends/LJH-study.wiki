@@ -1,1 +1,14 @@
-# CSS 정리
+# CSS 정리 목록
+1. [CSS 소개](#N1)
+2. [HTML과 CSS가 만나는 방법](#N2)
+
+
+## CSS 소개<a id="N1"></a>
+- HTML = 정보 
+- CSS = 디자인
+- 디자인 분리
+  - CSS가 더 효율적임
+  - 정보에 집중(전념)
+- `<style></style>` 사이에 css 문법 작성
+
+## HTML과 CSS가 만나는 방법<a id="N2"></a>
