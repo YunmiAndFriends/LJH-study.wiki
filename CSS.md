@@ -91,5 +91,5 @@
 - box-sizing
   - box-sizing: content-box; : 기본값, content의 크기만큼 너비, 높이 지정
   - box-sizing: border-box; : border의 두께가 다르더라도 border의 경계의 크기 동일 
-- * : 웹페이지의 등장하는 모든 태그 선택자
+- `*` : 웹페이지의 등장하는 모든 태그 선택자
 - margin 겹침
