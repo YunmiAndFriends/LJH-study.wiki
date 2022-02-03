@@ -6,6 +6,8 @@
 5. [타이포그래피](#N5)
 6. [상속](#N6)
 7. [캐스케이딩](#N7)
+8. [box model](#N8)
+9. [](#N)
 
 
 ## CSS 소개<a id="N1"></a>
@@ -80,3 +82,14 @@
 - 포괄적인 규칙 : 우선순위가 밀림
 - !important : 우선순위가 가장 높아짐, 좋은 방법은 x
 - 우선순위 : 코드 확인
+
+## box model<a id="N8"></a>
+- `border: 10px solid red;`와 같이 한 번에 표현 가능
+- padding : box 안쪽 부분
+- margin : box 바깥쪽 부분
+- width, height는 inline 방식에서는 무시
+- box-sizing
+  - box-sizing: content-box; : 기본값, content의 크기만큼 너비, 높이 지정
+  - box-sizing: border-box; : border의 두께가 다르더라도 border의 경계의 크기 동일 
+- * : 웹페이지의 등장하는 모든 태그 선택자
+- margin 겹침
