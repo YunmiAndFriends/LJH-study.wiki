@@ -7,6 +7,8 @@
 6. [표 만들기](#N6)
 7. [meta 태그](#N7)
 8. [의미론적인 태그](#N8)
+9. [검색엔진최적화](#N9)
+10. [웹 개발자 도구](#N10)
 
 ## 하이퍼텍스트와 속성<a id="N1"></a>
 ### a(anchor) 태그 : a 태그 안이 링크임을 알려주는 태그 -> a 태그만으로는 정보 불충분
@@ -81,3 +83,11 @@
 - `<nav></nav>` : 문서의 내비게이션 항목을 정리
 - `<article></article>` : 본문, 역할 분명
 - `<section></section>` :  역할 불분명, 문서의 구획들을 정의
+
+## 검색엔진최적화<a id="N9"></a>
+- 검색엔진 : 사용자가 검색한 것에 대한 가장 적합한 컨텐츠를 제공하는 것
+- 검색엔진 최적화 : 검색엔진들이 컨텐츠를 잘 해석하도록, 컨텐츠가 사용자로 하여금 상위에 노출될 수 있도록 하는 것
+- 검색엔진 최적화의 기본 : html 코드를 의미론적으로 타당한 태그로 잘 설명하는 것
+- [구글 검색엔진 최적화 기본 가이드](http://static.googleusercontent.com/media/www.google.com/ko//intl/ko/webmasters/docs/search-engine-optimization-starter-guide-ko.pdf)
+
+## 웹 개발자 도구<a id="N10"></a>
