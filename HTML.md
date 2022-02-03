@@ -9,6 +9,7 @@
 8. [의미론적인 태그](#N8)
 9. [검색엔진최적화](#N9)
 10. [웹 개발자 도구](#N10)
+11. [모바일 지원](#N11)
 
 ## 하이퍼텍스트와 속성<a id="N1"></a>
 ### a(anchor) 태그 : a 태그 안이 링크임을 알려주는 태그 -> a 태그만으로는 정보 불충분
@@ -91,3 +92,7 @@
 - [구글 검색엔진 최적화 기본 가이드](http://static.googleusercontent.com/media/www.google.com/ko//intl/ko/webmasters/docs/search-engine-optimization-starter-guide-ko.pdf)
 
 ## 웹 개발자 도구<a id="N10"></a>
+- 웹 개발을 할 때 필요한 분석작업, 실시간으로 수정해서 테스팅하는 작업을 도와주는 도구
+- 오른쪽 마우스 클릭 -> 검사 -> html 코드 확인 가능, 각 영역을 클릭해 코드 확인 가능
+
+## 모바일 지원<a id="N11"></a>
