@@ -2,7 +2,7 @@
 1. [CSS 소개](#N1)
 2. [HTML과 CSS가 만나는 방법](#N2)
 3. [선택자 종류](#N3)
-4. [](#N4)
+4. [속성](#N4)
 
 ## CSS 소개<a id="N1"></a>
 - HTML = 정보 
@@ -16,7 +16,7 @@
 - `<h1 style="color: red">Hello World</h1>`
 - ` <style>h2{color:blue}</style>`
 
-## 선택자<a id="N3"></a>
+## 선택자 종류<a id="N3"></a>
 1. [css cheat sheet](https://www.10bestdesign.com/blog/extensive-css-cheat-sheet--beginners-can-code-like-the-pros/)
 2. 선택자와 선언 : 코드 확인
 3. 아이디 선택자
@@ -44,3 +44,5 @@
    - 태그:hover{} 마우스 올렸을 때 적용
    - 태그:active{} 선택되었을 때 적용
    - 태그:focus{} 선택되었을 때 적용, 맨 밑에 작성
+
+## 속성<a id="N4"></a>
