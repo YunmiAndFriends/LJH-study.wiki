@@ -1,1 +1,1 @@
-## JavaScript 목록
+# JavaScript 정리 목록
